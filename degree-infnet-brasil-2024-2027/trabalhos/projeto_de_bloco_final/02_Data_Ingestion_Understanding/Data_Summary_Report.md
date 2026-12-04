@@ -4,8 +4,8 @@
 |-------|--------|
 | **Projeto** | ConectaFood — Plataforma inteligente de conexão com organizações sociais |
 | **Fase TDSP** | 02 — Data Ingestion & Understanding |
-| **Versão** | **v4.0 — Ciclo fechado (TP5)** |
-| **Data da revisão** | **23 de novembro de 2026** |
+| **Versão** | **v4.0 — Entrega Final (PB)** |
+| **Data da revisão** | **04 de dezembro de 2026** |
 
 Este relatório fecha o ciclo de vida dos dados do ConectaFood. As versões anteriores registraram a coleta (BeautifulSoup e Selenium), a publicação do CSV na API e o uso das descrições no modelo local de sentimento. Esta versão registra o uso que faltava: o mesmo CSV vira o contexto de um agente de linguagem que recomenda organizações e justifica a decisão em ESG e ODS.
 
